@@ -37,7 +37,7 @@ If PowerShell says `npm` is not recognized, Node.js may be installed but its fol
 
 1. Push the project to a GitHub repository.
 2. In repository **Settings → Pages**, choose **GitHub Actions** as the build and deployment source.
-3. Add a workflow that installs dependencies, builds the site, and uploads `dist/` as the Pages artifact.
+3. The included workflow installs locked dependencies, builds the site, and deploys `dist/` through GitHub Actions.
 4. The workflow derives the project path and `https://ACCOUNT.github.io` site origin automatically. Set the repository Actions variables `VITE_BASE_PATH` and `VITE_SITE_URL` only if you use a custom domain or need to override the defaults.
 5. The build writes correct canonical URLs, `robots.txt`, and `sitemap.xml` using those values. Do not publish a build that still contains `YOUR-DOMAIN.example`.
 
@@ -54,4 +54,3 @@ The app has no upload, external font, or analytics code. PDF/image bytes and QR 
 ## SEO and site ownership
 
 Each page has its own title and description, Open Graph tags, canonical URL, and semantic page content. The homepage includes WebSite structured data. The production build generates `robots.txt` and `sitemap.xml` for the configured deployment URL. The Contact page intentionally contains no invented email address: configure a real contact route or repository link before publication.
-
